@@ -1,395 +1,656 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dimitri Tchaheu Tchaheu — AI & Software Engineer</title>
-  <meta name="description" content="Dimitri Tchaheu Tchaheu — AI & Software Engineer, Data Scientist, and creator of AWók, an open collaborative speech annotation platform for low-resource African languages." />
-  <style>
-    :root {
-      --bg: #ffffff;
-      --surface: #f8f9fa;
-      --text: #111827;
-      --muted: #4b5563;
-      --border: #e5e7eb;
-      --accent: #0f4c81;
-      --accent-hover: #0a365c;
-      --tag-bg: #eef2f6;
-      --max-w: 840px;
-    }
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dimitri Tchaheu Tchaheu | AI &amp; Software Engineer</title>
+    <meta name="description"
+        content="Dimitri Tchaheu Tchaheu, AI and software engineer in Yaoundé building speech tools for African languages, predictive data systems, and web and mobile apps." />
+    <style>
+        :root {
+            --bg: #ffffff;
+            --surface: #f8f9fa;
+            --text: #111827;
+            --muted: #4b5563;
+            --border: #e5e7eb;
+            --accent: #0f4c81;
+            --accent-hover: #0a365c;
+            --tag-bg: #eef2f6;
+            --max-w: 840px;
+        }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-    }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
 
-    a {
-      color: var(--accent);
-      text-decoration: none;
-    }
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
 
-    a:hover {
-      color: var(--accent-hover);
-      text-decoration: underline;
-    }
+        a:hover {
+            color: var(--accent-hover);
+            text-decoration: underline;
+        }
 
-    .container {
-      max-width: var(--max-w);
-      margin: 0 auto;
-      padding: 3rem 1.5rem 4rem;
-    }
+        .container {
+            max-width: var(--max-w);
+            margin: 0 auto;
+            padding: 3rem 1.5rem 4rem;
+        }
 
-    header {
-      padding-bottom: 2rem;
-      border-bottom: 1px solid var(--border);
-      margin-bottom: 2.5rem;
-    }
+        header {
+            padding-bottom: 2rem;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 2.5rem;
+        }
 
-    .eyebrow {
-      font-size: 0.85rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--accent);
-      margin-bottom: 0.4rem;
-    }
+        .location {
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--accent);
+            margin-bottom: 0.35rem;
+        }
 
-    h1 {
-      font-size: 2.1rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      line-height: 1.2;
-      margin-bottom: 0.75rem;
-    }
+        h1 {
+            font-size: 2.05rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+            margin-bottom: 0.75rem;
+        }
 
-    .subtitle {
-      font-size: 1.05rem;
-      color: var(--muted);
-      max-width: 720px;
-      margin-bottom: 1.25rem;
-    }
+        .intro {
+            font-size: 1.03rem;
+            color: var(--muted);
+            max-width: 720px;
+            margin-bottom: 1.25rem;
+        }
 
-    .links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem 1.25rem;
-      font-size: 0.95rem;
-      font-weight: 500;
-    }
+        .links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem 1.25rem;
+            font-size: 0.94rem;
+            font-weight: 500;
+        }
 
-    section {
-      margin-bottom: 2.75rem;
-    }
+        section {
+            margin-bottom: 2.75rem;
+        }
 
-    h2 {
-      font-size: 1.25rem;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-      margin-bottom: 1.1rem;
-      padding-bottom: 0.4rem;
-      border-bottom: 1px solid var(--border);
-    }
+        h2 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+            margin-bottom: 1.15rem;
+            padding-bottom: 0.4rem;
+            border-bottom: 1px solid var(--border);
+        }
 
-    .featured-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--accent);
-      border-radius: 6px;
-      padding: 1.4rem 1.5rem;
-    }
+        .featured-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--accent);
+            border-radius: 6px;
+            padding: 1.4rem 1.5rem;
+        }
 
-    .featured-header {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 0.5rem;
-      margin-bottom: 0.6rem;
-    }
+        .featured-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.6rem;
+            margin-bottom: 0.7rem;
+        }
 
-    .featured-header h3 {
-      font-size: 1.15rem;
-      font-weight: 700;
-    }
+        .featured-title-group h3 {
+            font-size: 1.12rem;
+            font-weight: 700;
+        }
 
-    .btn {
-      display: inline-block;
-      background: var(--accent);
-      color: #ffffff;
-      font-size: 0.88rem;
-      font-weight: 600;
-      padding: 0.4rem 0.9rem;
-      border-radius: 4px;
-      text-decoration: none;
-    }
+        .date-badge {
+            display: inline-block;
+            font-size: 0.83rem;
+            font-weight: 500;
+            color: var(--muted);
+            margin-top: 0.1rem;
+        }
 
-    .btn:hover {
-      background: var(--accent-hover);
-      color: #ffffff;
-      text-decoration: none;
-    }
+        .btn {
+            display: inline-block;
+            background: var(--accent);
+            color: #ffffff;
+            font-size: 0.86rem;
+            font-weight: 600;
+            padding: 0.42rem 0.9rem;
+            border-radius: 4px;
+            text-decoration: none;
+        }
 
-    .featured-card p {
-      color: var(--muted);
-      margin-bottom: 0.85rem;
-      font-size: 0.97rem;
-    }
+        .btn:hover {
+            background: var(--accent-hover);
+            color: #ffffff;
+            text-decoration: none;
+        }
 
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.45rem;
-      margin-top: 0.75rem;
-    }
+        .featured-card p {
+            color: var(--muted);
+            margin-bottom: 0.8rem;
+            font-size: 0.96rem;
+        }
 
-    .tag {
-      background: var(--tag-bg);
-      color: #1f2937;
-      font-size: 0.8rem;
-      font-weight: 500;
-      padding: 0.2rem 0.6rem;
-      border-radius: 4px;
-    }
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem;
+            margin-top: 0.75rem;
+        }
 
-    .item {
-      margin-bottom: 1.4rem;
-    }
+        .tag {
+            background: var(--tag-bg);
+            color: #1f2937;
+            font-size: 0.79rem;
+            font-weight: 500;
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+        }
 
-    .item:last-child {
-      margin-bottom: 0;
-    }
+        .item {
+            margin-bottom: 1.45rem;
+        }
 
-    .item-header {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 0.25rem 1rem;
-      margin-bottom: 0.25rem;
-    }
+        .item:last-child {
+            margin-bottom: 0;
+        }
 
-    .item-title {
-      font-weight: 600;
-      font-size: 1.02rem;
-    }
+        .item-header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 0.2rem 1rem;
+            margin-bottom: 0.15rem;
+        }
 
-    .item-meta {
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
+        .item-title {
+            font-weight: 600;
+            font-size: 1.01rem;
+            color: var(--text);
+        }
 
-    .item p {
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
+        .item-date {
+            font-size: 0.86rem;
+            font-weight: 500;
+            color: var(--muted);
+            white-space: nowrap;
+        }
 
-    ul.clean-list {
-      list-style: none;
-      display: grid;
-      gap: 1rem;
-    }
+        .item-sub {
+            font-size: 0.9rem;
+            color: var(--accent);
+            margin-bottom: 0.35rem;
+            font-weight: 500;
+        }
 
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 1rem;
-    }
+        .item p {
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
 
-    .skill-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 1rem;
-    }
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+        }
 
-    .skill-box h3 {
-      font-size: 0.92rem;
-      font-weight: 700;
-      margin-bottom: 0.4rem;
-      color: var(--text);
-    }
+        .project-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            padding: 1.1rem 1.15rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
 
-    .skill-box p {
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 0.5rem;
+            margin-bottom: 0.15rem;
+        }
 
-    footer {
-      margin-top: 3rem;
-      padding-top: 1.5rem;
-      border-top: 1px solid var(--border);
-      font-size: 0.88rem;
-      color: var(--muted);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 0.5rem;
-    }
+        .project-card h3 {
+            font-size: 0.98rem;
+            font-weight: 600;
+            margin-bottom: 0.15rem;
+        }
 
-    @media (max-width: 600px) {
-      .container {
-        padding: 2rem 1.1rem 3rem;
-      }
-      h1 {
-        font-size: 1.75rem;
-      }
-    }
-  </style>
+        .project-header h3 {
+            margin-bottom: 0;
+        }
+
+        .repo-link {
+            font-size: 0.82rem;
+            font-weight: 500;
+            white-space: nowrap;
+        }
+
+        .project-card .item-date {
+            display: block;
+            margin-bottom: 0.55rem;
+        }
+
+        .project-card p {
+            font-size: 0.9rem;
+            color: var(--muted);
+            margin-bottom: 0.75rem;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1rem;
+        }
+
+        .skill-box {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            padding: 1rem;
+        }
+
+        .skill-box h3 {
+            font-size: 0.92rem;
+            font-weight: 700;
+            margin-bottom: 0.35rem;
+            color: var(--text);
+        }
+
+        .skill-box p {
+            font-size: 0.88rem;
+            color: var(--muted);
+        }
+
+        footer {
+            margin-top: 3rem;
+            padding-top: 1.4rem;
+            border-top: 1px solid var(--border);
+            font-size: 0.87rem;
+            color: var(--muted);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 0.5rem;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 2rem 1.1rem 3rem;
+            }
+
+            h1 {
+                font-size: 1.75rem;
+            }
+        }
+    </style>
 </head>
+
 <body>
-  <main class="container">
-    <header>
-      <div class="eyebrow">Yaoundé, Cameroon</div>
-      <h1>Dimitri Tchaheu Tchaheu</h1>
-      <p class="subtitle">
-        AI &amp; Software Engineer and Data Scientist building open speech infrastructure for low-resource African languages, predictive data systems, and production web &amp; mobile applications.
-      </p>
-      <nav class="links" aria-label="Primary links">
-        <a href="https://awok.africa" target="_blank" rel="noopener noreferrer">AWók Platform ↗</a>
-        <a href="https://github.com/mende237" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        <a href="https://www.linkedin.com/in/dimitri-tchaheu-tchaheu-11a57224a/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-        <a href="mailto:dimitritchaheutchaheu@gmail.com">dimitritchaheutchaheu@gmail.com</a>
-      </nav>
-    </header>
+    <main class="container">
+        <header>
+            <div class="location">Yaoundé, Cameroon</div>
+            <h1>Dimitri Tchaheu Tchaheu</h1>
+            <p class="intro">
+                I'm an AI and software engineer based in Yaoundé. My work focuses on speech technology for low-resource
+                African languages, applied data science, and shipping practical web and mobile software.
+            </p>
+            <nav class="links" aria-label="Primary links">
+                <a href="https://awok.africa" target="_blank" rel="noopener noreferrer">AWók ↗</a>
+                <a href="https://github.com/mende237" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a href="https://www.linkedin.com/in/dimitri-tchaheu-tchaheu-11a57224a/" target="_blank"
+                    rel="noopener noreferrer">LinkedIn ↗</a>
+                <a href="mailto:dimitritchaheutchaheu@gmail.com">dimitritchaheutchaheu@gmail.com</a>
+            </nav>
+        </header>
 
-    <section id="featured">
-      <h2>Featured Project</h2>
-      <div class="featured-card">
-        <div class="featured-header">
-          <h3>AWók — Collaborative Speech &amp; Tonal Annotation Platform</h3>
-          <a class="btn" href="https://awok.africa" target="_blank" rel="noopener noreferrer">Visit awok.africa ↗</a>
-        </div>
-        <p>
-          AWók is a web-based collaborative data platform designed to build high-quality, community-validated speech corpora and open AI models for under-resourced African languages. Starting with <strong>Ewondo</strong> before expanding to additional tonal languages, the platform enables native-speaker volunteers to validate tonal annotations and transcriptions on segmented ~5-second audio clips.
-        </p>
-        <p>
-          I designed and developed the entire web platform architecture end-to-end—covering backend services, annotation workflows, object storage, and deployment—as part of a grassroots initiative aimed at making sovereign speech technology accessible to local communities.
-        </p>
-        <div class="tags">
-          <span class="tag">Low-Resource Speech AI</span>
-          <span class="tag">Spring Boot</span>
-          <span class="tag">React &amp; Vite</span>
-          <span class="tag">Cloudflare R2</span>
-          <span class="tag">Open Data Infrastructure</span>
-        </div>
-      </div>
-    </section>
+        <section id="featured">
+            <h2>Current Focus</h2>
+            <div class="featured-card">
+                <div class="featured-header">
+                    <div class="featured-title-group">
+                        <h3>AWók: Collaborative Speech &amp; Tonal Annotation Platform</h3>
+                        <span class="date-badge">2026 – Present (Launched Nov 2026)</span>
+                    </div>
+                    <a class="btn" href="https://awok.africa" target="_blank" rel="noopener noreferrer">Visit
+                        awok.africa ↗</a>
+                </div>
+                <p>
+                    Most African tonal languages are still absent from modern speech tools because clean, properly
+                    annotated audio datasets are scarce. With a small group, I launched AWók to tackle this gap,
+                    starting with <strong>Ewondo</strong> before opening the platform to other languages.
+                </p>
+                <p>
+                    A friend and I scraped and segmented audio into short clips of about 5 seconds so native-speaker
+                    volunteers can focus strictly on validating tones and transcriptions online. I built the entire web
+                    platform myself, from the backend API and storage pipeline to the annotation interface, with the
+                    next phase centered on training open speech models directly on these validated datasets.
+                </p>
+                <div class="tags">
+                    <span class="tag">Speech AI</span>
+                    <span class="tag">Spring Boot</span>
+                    <span class="tag">React &amp; Vite</span>
+                    <span class="tag">Cloudflare R2</span>
+                    <span class="tag">Open Datasets</span>
+                </div>
+            </div>
+        </section>
 
-    <section id="research">
-      <h2>Research &amp; Publications</h2>
-      <ul class="clean-list">
-        <li class="item">
-          <div class="item-header">
-            <span class="item-title">A triphone hidden Markov model for forced alignment of Nda' Nda' speech</span>
-            <span class="item-meta">DASSA'2025 Workshop</span>
-          </div>
-          <p>
-            Scientific communication presenting acoustic modeling and forced alignment methods tailored to Nda' Nda', a low-resource Cameroonian tonal language, building on graduate research in automatic speech recognition.
-          </p>
-        </li>
-        <li class="item">
-          <div class="item-header">
-            <span class="item-title">Investigating and Improving Pedestrian Safety in an Urban Environment of a Low- or Middle-Income Country: A Case Study of Yaoundé, Cameroon</span>
-            <span class="item-meta">Future Transportation (Co-author)</span>
-          </div>
-          <p>
-            Peer-reviewed urban transport safety study analyzing pedestrian infrastructure and risk factors in Yaoundé.
-            <a href="https://doi.org/10.3390/futuretransp4020026" target="_blank" rel="noopener noreferrer">DOI: 10.3390/futuretransp4020026 ↗</a>
-          </p>
-        </li>
-      </ul>
-    </section>
+        <section id="projects">
+            <h2>Other Projects</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div>
+                        <div class="project-header">
+                            <h3>Smart Bible Scraping Toolkit</h3>
+                            <a class="repo-link" href="https://github.com/mende237/smart-bible-scraping" target="_blank"
+                                rel="noopener noreferrer">GitHub ↗</a>
+                        </div>
+                        <span class="item-date">Apr 2026 – Sep 2026</span>
+                        <p>
+                            Playwright-based toolkit for collecting and processing multilingual text and audio data,
+                            with automated cleaning, verse-level audio segmentation, workload distribution, and Google
+                            Drive sync for ASR dataset creation.
+                        </p>
+                    </div>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Playwright</span>
+                        <span class="tag">Speech AI</span>
+                        <span class="tag">ASR Datasets</span>
+                    </div>
+                </article>
 
-    <section id="experience">
-      <h2>Selected Experience</h2>
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">Technical Consultant — One Health Data Alliance Africa (OHDAA)</span>
-          <span class="item-meta">GIZ &amp; ZOONOSES Program, Cameroon</span>
-        </div>
-        <p>
-          Analyzed multi-sectoral climatic, geographic, and epidemiological datasets to build predictive surveillance models and data visualizations for climate-sensitive diseases including malaria, cholera, and canine rabies.
-        </p>
-      </div>
+                <article class="project-card">
+                    <div>
+                        <div class="project-header">
+                            <h3>Pedestrian Tracking in Yaoundé</h3>
+                            <a class="repo-link" href="https://github.com/mende237/pedestrian-tracking-yaounde"
+                                target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                        </div>
+                        <span class="item-date">Sep 2026</span>
+                        <p>
+                            Pedestrian trajectory extraction and analysis in an LMIC mixed-traffic urban environment,
+                            comparing Yaoundé's movement patterns against standard ETH/UCY benchmarks.
+                        </p>
+                    </div>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Computer Vision</span>
+                        <span class="tag">Jupyter</span>
+                        <span class="tag">Transport</span>
+                    </div>
+                </article>
 
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">Data Scientist Engineer &amp; Team Lead</span>
-          <span class="item-meta">World Voice Group (WVG)</span>
-        </div>
-        <p>
-          Led engineering and data science workflows, bridging applied machine learning research with production software delivery.
-        </p>
-      </div>
+                <article class="project-card">
+                    <div>
+                        <div class="project-header">
+                            <h3>RL Agent &amp; JavaFX Platformer</h3>
+                            <a class="repo-link" href="https://github.com/mende237/simple-mario-game" target="_blank"
+                                rel="noopener noreferrer">GitHub ↗</a>
+                        </div>
+                        <span class="item-date">Feb 2026 – Apr 2026</span>
+                        <p>
+                            Built a 2D platformer game in JavaFX and Maven wired to a Python reinforcement learning
+                            agent over gRPC, paired with a cross-platform Perl launcher for Windows and Ubuntu.
+                        </p>
+                    </div>
+                    <div class="tags">
+                        <span class="tag">JavaFX</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">gRPC</span>
+                        <span class="tag">RL</span>
+                    </div>
+                </article>
 
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">IT Specialist, Developer &amp; Course Instructor</span>
-          <span class="item-meta">CFA KYAD CENTER, Yaoundé</span>
-        </div>
-        <p>
-          Teach cybersecurity, IT infrastructure, and information systems coursework; designed and deployed student enrollment workflows and automated PDF certificate and ID generation systems.
-        </p>
-      </div>
-    </section>
+                <article class="project-card">
+                    <div>
+                        <h3>Wanta Shop</h3>
+                        <span class="item-date">2025 – 2026</span>
+                        <p>
+                            Cross-platform mobile e-commerce app with store and product views, cart state management,
+                            light/dark themes, and Stripe checkout integration.
+                        </p>
+                    </div>
+                    <div class="tags">
+                        <span class="tag">React Native</span>
+                        <span class="tag">Expo</span>
+                        <span class="tag">Stripe</span>
+                    </div>
+                </article>
 
-    <section id="education">
-      <h2>Education</h2>
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">M.Sc. in Data Science</span>
-          <span class="item-meta">University of Yaoundé I — Distinction: Très Bien</span>
-        </div>
-        <p>Thesis on automatic speech recognition using Hidden Markov Models.</p>
-      </div>
+                <article class="project-card">
+                    <div>
+                        <div class="project-header">
+                            <h3>Computer Vision in C</h3>
+                            <a class="repo-link" href="https://github.com/mende237/computer-vision" target="_blank"
+                                rel="noopener noreferrer">GitHub ↗</a>
+                        </div>
+                        <span class="item-date">2022 – 2026</span>
+                        <p>
+                            Core computer vision and image processing algorithms implemented from scratch in C, focusing
+                            on image transformations and analysis techniques.
+                        </p>
+                    </div>
+                    <div class="tags">
+                        <span class="tag">C</span>
+                        <span class="tag">Computer Vision</span>
+                        <span class="tag">Image Processing</span>
+                    </div>
+                </article>
 
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">M.Sc. in Transport Planning (English-taught)</span>
-          <span class="item-meta">ENSTP (Cameroon), ULB (Belgium), Univ. of Padua &amp; Sapienza Univ. of Rome (Italy)</span>
-        </div>
-        <p>International consortium program focused on urban mobility modeling, infrastructure planning, and quantitative analysis.</p>
-      </div>
+                <article class="project-card">
+                    <div>
+                        <div class="project-header">
+                            <h3>Finite-State Automata Toolkit</h3>
+                            <a class="repo-link" href="https://github.com/mende237/automaton" target="_blank"
+                                rel="noopener noreferrer">GitHub ↗</a>
+                        </div>
+                        <span class="item-date">2021 – 2025</span>
+                        <p>
+                            Toolkit for building, simulating, and analyzing finite-state machines, implemented in both C
+                            and Java.
+                        </p>
+                    </div>
+                    <div class="tags">
+                        <span class="tag">C</span>
+                        <span class="tag">Java</span>
+                        <span class="tag">Automata</span>
+                    </div>
+                </article>
 
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">B.Sc. in Fundamental Computer Science</span>
-          <span class="item-meta">University of Yaoundé I</span>
-        </div>
-      </div>
-    </section>
+                <article class="project-card">
+                    <div>
+                        <div class="project-header">
+                            <h3>University Information Voice Bot</h3>
+                            <a class="repo-link" href="https://github.com/mende237/voice_bot" target="_blank"
+                                rel="noopener noreferrer">GitHub ↗</a>
+                        </div>
+                        <span class="item-date">2021 – 2022</span>
+                        <p>
+                            Built a voice-driven campus assistant with two teammates during my first year of the Data
+                            Science Master's at the University of Yaoundé I to answer common student queries.
+                        </p>
+                    </div>
+                    <div class="tags">
+                        <span class="tag">Speech</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">NLP</span>
+                    </div>
+                </article>
+            </div>
+        </section>
 
-    <section id="skills">
-      <h2>Technical Stack</h2>
-      <div class="skills-grid">
-        <div class="skill-box">
-          <h3>AI, Speech &amp; Data</h3>
-          <p>Python, Pandas, Scikit-learn, XGBoost, Hidden Markov Models (ASR), OpenCV, YOLOv8</p>
-        </div>
-        <div class="skill-box">
-          <h3>Backend &amp; Frontend</h3>
-          <p>Java, Spring Boot, Django, TypeScript, JavaScript, React, React Native, Vite, gRPC, PHP, SQL</p>
-        </div>
-        <div class="skill-box">
-          <h3>Infrastructure &amp; DevOps</h3>
-          <p>Docker, Nginx, GitLab CI/CD, Cloudflare R2 &amp; Workers, Linux (Ubuntu), Bash</p>
-        </div>
-      </div>
-    </section>
+        <section id="research">
+            <h2>Research &amp; Publications</h2>
 
-    <footer>
-      <span>© 2026 Dimitri Tchaheu Tchaheu</span>
-      <span>Built for open web &amp; sovereign AI initiatives</span>
-    </footer>
-  </main>
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">A triphone hidden Markov model for forced alignment of Nda' Nda'
+                        speech</span>
+                    <span class="item-date">2025</span>
+                </div>
+                <div class="item-sub">DASSA'2025 Workshop</div>
+                <p>
+                    Presented acoustic modeling and forced alignment work for Nda' Nda', a low-resource Cameroonian
+                    tonal language, continuing my graduate research in automatic speech recognition.
+                    <a href="https://hal.science/hal-05249237/document" target="_blank" rel="noopener noreferrer">Read
+                        paper (HAL) ↗</a> ·
+                    <a href="https://github.com/mende237/Nda-Nda-Force-Aligner" target="_blank"
+                        rel="noopener noreferrer">Code (GitHub) ↗</a>
+                </p>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Investigating and Improving Pedestrian Safety in an Urban Environment of a
+                        Low- or Middle-Income Country: A Case Study of Yaoundé, Cameroon</span>
+                    <span class="item-date">2024</span>
+                </div>
+                <div class="item-sub">Future Transportation (Co-author)</div>
+                <p>
+                    Co-authored a field study examining pedestrian infrastructure, traffic behavior, and safety
+                    improvements in Yaoundé.
+                    <a href="https://doi.org/10.3390/futuretransp4020026" target="_blank" rel="noopener noreferrer">Read
+                        paper (DOI) ↗</a>
+                </p>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Experience</h2>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">IT Specialist, Application Maintenance &amp; Course Instructor</span>
+                    <span class="item-date">Aug 2024 – Present</span>
+                </div>
+                <div class="item-sub">CFA KYAD CENTER, Yaoundé</div>
+                <p>
+                    Maintain internal school software and built the PHP/FPDF modules handling student pre-registration,
+                    enrollment workflows, and automated PDF certificates and ID cards. I also teach cybersecurity, IT
+                    infrastructure, and information systems courses (BTS SIO &amp; BTS CG).
+                </p>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Data Scientist &amp; Full-Stack Engineer (Team Lead)</span>
+                    <span class="item-date">Apr 2023 – Aug 2026</span>
+                </div>
+                <div class="item-sub">World Voice Group (WVG), Yaoundé</div>
+                <p>
+                    Led a small engineering and data science team, handling full-stack web development alongside applied
+                    machine learning features from prototyping to production.
+                </p>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Technical Consultant, One Health Data Alliance Africa (OHDAA)</span>
+                    <span class="item-date">Aug 2025 – Jul 2026</span>
+                </div>
+                <div class="item-sub">GIZ &amp; ZOONOSES Program, Cameroon</div>
+                <p>
+                    Worked with climatic, geographic, and epidemiological records across sectors to build predictive
+                    surveillance models and dashboards for malaria, cholera, and canine rabies.
+                </p>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">Software Engineer</span>
+                    <span class="item-date">Jan 2025 – Dec 2025</span>
+                </div>
+                <div class="item-sub">CGWEB, Yaoundé</div>
+                <p>
+                    Developed and shipped web and backend features for client software projects, collaborating on
+                    architecture and delivery.
+                </p>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">M.Sc. in Data Science</span>
+                    <span class="item-date">2021 – 2025</span>
+                </div>
+                <div class="item-sub">University of Yaoundé I · Distinction: Très Bien</div>
+                <p>Thesis on automatic speech recognition using Hidden Markov Models.</p>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">M.Sc. in Transport Planning (English-taught)</span>
+                    <span class="item-date">2022 – 2024</span>
+                </div>
+                <div class="item-sub">ENSTP (Cameroon), ULB (Belgium), Univ. of Padua &amp; Sapienza Univ. of Rome
+                    (Italy)</div>
+                <p>Joint international program covering urban mobility modeling, transport infrastructure, and
+                    quantitative planning.</p>
+            </div>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">B.Sc. in Fundamental Computer Science</span>
+                    <span class="item-date">2018 – 2021</span>
+                </div>
+                <div class="item-sub">University of Yaoundé I</div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Tools I Work With</h2>
+            <div class="skills-grid">
+                <div class="skill-box">
+                    <h3>AI, Speech &amp; Data</h3>
+                    <p>Python, Pandas, Scikit-learn, XGBoost, Hidden Markov Models (ASR), OpenCV, YOLOv8</p>
+                </div>
+                <div class="skill-box">
+                    <h3>Web &amp; Mobile</h3>
+                    <p>Java, Spring Boot, Django, TypeScript, JavaScript, React, React Native, Vite, gRPC, PHP, SQL</p>
+                </div>
+                <div class="skill-box">
+                    <h3>Infra &amp; Ops</h3>
+                    <p>Docker, Nginx, GitLab CI/CD, Cloudflare R2 &amp; Workers, Doppler, Ubuntu Linux, Bash</p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <span>© 2026 Dimitri Tchaheu Tchaheu</span>
+            <span>Yaoundé, Cameroon</span>
+        </footer>
+    </main>
 </body>
+
 </html>
