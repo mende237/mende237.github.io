@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dimitri Tchaheu Tchaheu — AI & Software Engineer</title>
+  <meta name="description" content="Dimitri Tchaheu Tchaheu — AI & Software Engineer, Data Scientist, and creator of AWók, an open collaborative speech annotation platform for low-resource African languages." />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8f9fa;
+      --text: #111827;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --accent: #0f4c81;
+      --accent-hover: #0a365c;
+      --tag-bg: #eef2f6;
+      --max-w: 840px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 3rem 1.5rem 4rem;
+    }
+
+    header {
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 2.5rem;
+    }
+
+    .eyebrow {
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 0.4rem;
+    }
+
+    h1 {
+      font-size: 2.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 0.75rem;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      color: var(--muted);
+      max-width: 720px;
+      margin-bottom: 1.25rem;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.25rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    section {
+      margin-bottom: 2.75rem;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 1.1rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .featured-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 6px;
+      padding: 1.4rem 1.5rem;
+    }
+
+    .featured-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .featured-header h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 0.4rem 0.9rem;
+      border-radius: 4px;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background: var(--accent-hover);
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    .featured-card p {
+      color: var(--muted);
+      margin-bottom: 0.85rem;
+      font-size: 0.97rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 0.75rem;
+    }
+
+    .tag {
+      background: var(--tag-bg);
+      color: #1f2937;
+      font-size: 0.8rem;
+      font-weight: 500;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+    }
+
+    .item {
+      margin-bottom: 1.4rem;
+    }
+
+    .item:last-child {
+      margin-bottom: 0;
+    }
+
+    .item-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.25rem 1rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .item-title {
+      font-weight: 600;
+      font-size: 1.02rem;
+    }
+
+    .item-meta {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .item p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    ul.clean-list {
+      list-style: none;
+      display: grid;
+      gap: 1rem;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+
+    .skill-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1rem;
+    }
+
+    .skill-box h3 {
+      font-size: 0.92rem;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+      color: var(--text);
+    }
+
+    .skill-box p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 2rem 1.1rem 3rem;
+      }
+      h1 {
+        font-size: 1.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="eyebrow">Yaoundé, Cameroon</div>
+      <h1>Dimitri Tchaheu Tchaheu</h1>
+      <p class="subtitle">
+        AI &amp; Software Engineer and Data Scientist building open speech infrastructure for low-resource African languages, predictive data systems, and production web &amp; mobile applications.
+      </p>
+      <nav class="links" aria-label="Primary links">
+        <a href="https://awok.africa" target="_blank" rel="noopener noreferrer">AWók Platform ↗</a>
+        <a href="https://github.com/mende237" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/dimitri-tchaheu-tchaheu-11a57224a/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="mailto:dimitritchaheutchaheu@gmail.com">dimitritchaheutchaheu@gmail.com</a>
+      </nav>
+    </header>
+
+    <section id="featured">
+      <h2>Featured Project</h2>
+      <div class="featured-card">
+        <div class="featured-header">
+          <h3>AWók — Collaborative Speech &amp; Tonal Annotation Platform</h3>
+          <a class="btn" href="https://awok.africa" target="_blank" rel="noopener noreferrer">Visit awok.africa ↗</a>
+        </div>
+        <p>
+          AWók is a web-based collaborative data platform designed to build high-quality, community-validated speech corpora and open AI models for under-resourced African languages. Starting with <strong>Ewondo</strong> before expanding to additional tonal languages, the platform enables native-speaker volunteers to validate tonal annotations and transcriptions on segmented ~5-second audio clips.
+        </p>
+        <p>
+          I designed and developed the entire web platform architecture end-to-end—covering backend services, annotation workflows, object storage, and deployment—as part of a grassroots initiative aimed at making sovereign speech technology accessible to local communities.
+        </p>
+        <div class="tags">
+          <span class="tag">Low-Resource Speech AI</span>
+          <span class="tag">Spring Boot</span>
+          <span class="tag">React &amp; Vite</span>
+          <span class="tag">Cloudflare R2</span>
+          <span class="tag">Open Data Infrastructure</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="research">
+      <h2>Research &amp; Publications</h2>
+      <ul class="clean-list">
+        <li class="item">
+          <div class="item-header">
+            <span class="item-title">A triphone hidden Markov model for forced alignment of Nda' Nda' speech</span>
+            <span class="item-meta">DASSA'2025 Workshop</span>
+          </div>
+          <p>
+            Scientific communication presenting acoustic modeling and forced alignment methods tailored to Nda' Nda', a low-resource Cameroonian tonal language, building on graduate research in automatic speech recognition.
+          </p>
+        </li>
+        <li class="item">
+          <div class="item-header">
+            <span class="item-title">Investigating and Improving Pedestrian Safety in an Urban Environment of a Low- or Middle-Income Country: A Case Study of Yaoundé, Cameroon</span>
+            <span class="item-meta">Future Transportation (Co-author)</span>
+          </div>
+          <p>
+            Peer-reviewed urban transport safety study analyzing pedestrian infrastructure and risk factors in Yaoundé.
+            <a href="https://doi.org/10.3390/futuretransp4020026" target="_blank" rel="noopener noreferrer">DOI: 10.3390/futuretransp4020026 ↗</a>
+          </p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="experience">
+      <h2>Selected Experience</h2>
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Technical Consultant — One Health Data Alliance Africa (OHDAA)</span>
+          <span class="item-meta">GIZ &amp; ZOONOSES Program, Cameroon</span>
+        </div>
+        <p>
+          Analyzed multi-sectoral climatic, geographic, and epidemiological datasets to build predictive surveillance models and data visualizations for climate-sensitive diseases including malaria, cholera, and canine rabies.
+        </p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">Data Scientist Engineer &amp; Team Lead</span>
+          <span class="item-meta">World Voice Group (WVG)</span>
+        </div>
+        <p>
+          Led engineering and data science workflows, bridging applied machine learning research with production software delivery.
+        </p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">IT Specialist, Developer &amp; Course Instructor</span>
+          <span class="item-meta">CFA KYAD CENTER, Yaoundé</span>
+        </div>
+        <p>
+          Teach cybersecurity, IT infrastructure, and information systems coursework; designed and deployed student enrollment workflows and automated PDF certificate and ID generation systems.
+        </p>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">M.Sc. in Data Science</span>
+          <span class="item-meta">University of Yaoundé I — Distinction: Très Bien</span>
+        </div>
+        <p>Thesis on automatic speech recognition using Hidden Markov Models.</p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">M.Sc. in Transport Planning (English-taught)</span>
+          <span class="item-meta">ENSTP (Cameroon), ULB (Belgium), Univ. of Padua &amp; Sapienza Univ. of Rome (Italy)</span>
+        </div>
+        <p>International consortium program focused on urban mobility modeling, infrastructure planning, and quantitative analysis.</p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <span class="item-title">B.Sc. in Fundamental Computer Science</span>
+          <span class="item-meta">University of Yaoundé I</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Stack</h2>
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>AI, Speech &amp; Data</h3>
+          <p>Python, Pandas, Scikit-learn, XGBoost, Hidden Markov Models (ASR), OpenCV, YOLOv8</p>
+        </div>
+        <div class="skill-box">
+          <h3>Backend &amp; Frontend</h3>
+          <p>Java, Spring Boot, Django, TypeScript, JavaScript, React, React Native, Vite, gRPC, PHP, SQL</p>
+        </div>
+        <div class="skill-box">
+          <h3>Infrastructure &amp; DevOps</h3>
+          <p>Docker, Nginx, GitLab CI/CD, Cloudflare R2 &amp; Workers, Linux (Ubuntu), Bash</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 Dimitri Tchaheu Tchaheu</span>
+      <span>Built for open web &amp; sovereign AI initiatives</span>
+    </footer>
+  </main>
+</body>
+</html>
