@@ -56,6 +56,27 @@
             margin-bottom: 2.5rem;
         }
 
+        .header-content {
+            display: flex;
+            align-items: center;
+            gap: 1.75rem;
+        }
+
+        .profile-photo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: center top;
+            border: 2px solid var(--border);
+            flex-shrink: 0;
+        }
+
+        .header-text {
+            flex: 1;
+            min-width: 0;
+        }
+
         .location {
             font-size: 0.85rem;
             font-weight: 600;
@@ -305,6 +326,17 @@
                 padding: 2rem 1.1rem 3rem;
             }
 
+            .header-content {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1.15rem;
+            }
+
+            .profile-photo {
+                width: 96px;
+                height: 96px;
+            }
+
             h1 {
                 font-size: 1.75rem;
             }
@@ -315,19 +347,28 @@
 <body>
     <main class="container">
         <header>
-            <div class="location">Yaoundé, Cameroon</div>
-            <h1>Dimitri Tchaheu Tchaheu</h1>
-            <p class="intro">
-                I'm an AI and software engineer based in Yaoundé. My work focuses on speech technology for low-resource
-                African languages, applied data science, and shipping practical web and mobile software.
-            </p>
-            <nav class="links" aria-label="Primary links">
-                <a href="https://awok.africa" target="_blank" rel="noopener noreferrer">AWók ↗</a>
-                <a href="https://github.com/mende237" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-                <a href="https://www.linkedin.com/in/dimitri-tchaheu-tchaheu-11a57224a/" target="_blank"
-                    rel="noopener noreferrer">LinkedIn ↗</a>
-                <a href="mailto:dimitritchaheutchaheu@gmail.com">dimitritchaheutchaheu@gmail.com</a>
-            </nav>
+            <div class="header-content">
+                <img class="profile-photo" src="profile-photo.png" alt="Dimitri Tchaheu Tchaheu" width="120"
+                    height="120" />
+                <div class="header-text">
+                    <div class="location">Yaoundé, Cameroon</div>
+                    <h1>Dimitri Tchaheu Tchaheu</h1>
+                    <p class="intro">
+                        I'm an AI and software engineer based in Yaoundé. My work focuses on speech technology for
+                        low-resource African languages, applied data science, and shipping practical web and mobile
+                        software.
+                    </p>
+                    <nav class="links" aria-label="Primary links">
+                        <a href="https://awok.africa" target="_blank" rel="noopener noreferrer">AWók ↗</a>
+                        <a href="https://github.com/mende237" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                        <a href="https://scholar.google.com/citations?user=TRronc8AAAAJ&amp;hl=en" target="_blank"
+                            rel="noopener noreferrer">Google Scholar ↗</a>
+                        <a href="https://www.linkedin.com/in/dimitri-tchaheu-tchaheu-11a57224a/" target="_blank"
+                            rel="noopener noreferrer">LinkedIn ↗</a>
+                        <a href="mailto:dimitritchaheutchaheu@gmail.com">dimitritchaheutchaheu@gmail.com</a>
+                    </nav>
+                </div>
+            </div>
         </header>
 
         <section id="featured">
@@ -543,6 +584,24 @@
             </div>
         </section>
 
+        <section id="awards">
+            <h2>Awards</h2>
+
+            <div class="item">
+                <div class="item-header">
+                    <span class="item-title">3rd Prize – Application Development Contest</span>
+                    <span class="item-date">Dec 2024</span>
+                </div>
+                <div class="item-sub"><a href="https://cgweb.ca/" target="_blank" rel="noopener noreferrer">CGWEB ↗</a></div>
+                <p>
+                    Awarded 3rd place (CAD $1,000 prize) for designing the Spring Boot microservices backend
+                    architecture of the EcoTrip carpooling platform.
+                    <a href="https://gitlab.com/groups/kdc237/ecotrip" target="_blank" rel="noopener noreferrer">Project
+                        (GitLab) ↗</a>
+                </p>
+            </div>
+        </section>
+
         <section id="experience">
             <h2>Experience</h2>
 
@@ -551,11 +610,12 @@
                     <span class="item-title">IT Specialist, Application Maintenance &amp; Course Instructor</span>
                     <span class="item-date">Aug 2024 – Present</span>
                 </div>
-                <div class="item-sub">CFA KYAD CENTER, Yaoundé</div>
+                <div class="item-sub"><a href="https://kyadcenter.com/" target="_blank" rel="noopener noreferrer">CFA
+                        KYAD CENTER ↗</a>, Yaoundé</div>
                 <p>
-                    Maintain internal school software and built the PHP/FPDF modules handling student pre-registration,
-                    enrollment workflows, and automated PDF certificates and ID cards. I also teach cybersecurity, IT
-                    infrastructure, and information systems courses (BTS SIO &amp; BTS CG).
+                    Led corrective and evolutionary maintenance of the institution's web platform, overseeing system
+                    administration, security monitoring, and performance optimization. Also delivered technical training
+                    and support on information systems reliability and IT service cybersecurity (BTS SIO module).
                 </p>
             </div>
 
@@ -564,7 +624,8 @@
                     <span class="item-title">Data Scientist &amp; Full-Stack Engineer (Team Lead)</span>
                     <span class="item-date">Apr 2023 – Aug 2026</span>
                 </div>
-                <div class="item-sub">World Voice Group (WVG), Yaoundé</div>
+                <div class="item-sub"><a href="https://www.worldvoice.eu/" target="_blank"
+                        rel="noopener noreferrer">World Voice Group (WVG) ↗</a>, Yaoundé</div>
                 <p>
                     Led a small engineering and data science team, handling full-stack web development alongside applied
                     machine learning features from prototyping to production.
@@ -576,7 +637,10 @@
                     <span class="item-title">Technical Consultant, One Health Data Alliance Africa (OHDAA)</span>
                     <span class="item-date">Aug 2025 – Jul 2026</span>
                 </div>
-                <div class="item-sub">GIZ &amp; ZOONOSES Program, Cameroon</div>
+                <div class="item-sub"><a href="https://www.giz.de/en/regions/africa/cameroon" target="_blank"
+                        rel="noopener noreferrer">GIZ ↗</a> &amp; <a
+                        href="https://minepia.cm/site/en/the-ministry/central-administration/the-directions/veterinary-services-branch/department-for-the-prevention-and-control-of-zoonoses/"
+                        target="_blank" rel="noopener noreferrer">ZOONOSES Program ↗</a>, Cameroon</div>
                 <p>
                     Worked with climatic, geographic, and epidemiological records across sectors to build predictive
                     surveillance models and dashboards for malaria, cholera, and canine rabies.
@@ -588,10 +652,12 @@
                     <span class="item-title">Software Engineer</span>
                     <span class="item-date">Jan 2025 – Dec 2025</span>
                 </div>
-                <div class="item-sub">CGWEB, Yaoundé</div>
+                <div class="item-sub"><a href="https://cgweb.ca/" target="_blank" rel="noopener noreferrer">CGWEB ↗</a>,
+                    Yaoundé</div>
                 <p>
-                    Developed and shipped web and backend features for client software projects, collaborating on
-                    architecture and delivery.
+                    Built responsive web interfaces and administrative dashboards in React for restaurant management and
+                    carpooling platforms. Integrated RESTful APIs, implemented real-time features with WebSockets, and
+                    set up CI/CD pipelines for automated builds and deployments.
                 </p>
             </div>
         </section>
